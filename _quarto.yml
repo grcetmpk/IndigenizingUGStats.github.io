@@ -5,6 +5,8 @@ project:
 website:
   title: "ISDSE"
   favicon: images/ISDSE.png
+  page-footer:
+    center: "This work is licensed under [CC BY 4.0](https://creativecommons.org)."
   navbar:
     left:
       - href: index.qmd
